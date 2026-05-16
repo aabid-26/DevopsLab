@@ -1,0 +1,10 @@
+#!/bin/bash
+
+echo "'ecs-cli' is no longer included in AWS CloudShell."
+echo
+echo "AWS recommends using AWS Copilot CLI instead, which is already installed in CloudShell."
+echo
+echo "To get started with Copilot, try:"
+echo "    copilot --help"
+echo "Or refer to the official documentation: "
+echo "    https://aws.amazon.com/containers/copilot/"
